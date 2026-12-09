@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Portfolio</title>
+
+    <link rel="stylesheet" href="Vanica.css">
+</head>
+
+<body>
+
+    <!-- BACKGROUND IMAGE CAROUSEL -->
+    <div class="background-slider">
+
+        <div class="background-track">
+
+            <img src="https://t3.ftcdn.net/jpg/08/11/26/38/360_F_811263894_XYFjlPILiqDopxTdrChPaUep0tCoXWLl.jpg"
+                 alt="Background 1">
+
+            <img src="https://i.pinimg.com/736x/f6/b5/37/f6b537768b83dc0299c2a5047adae141.jpg"
+                 alt="Background 2">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8U5U0rWhsIPWqCrH5bc8ujFZUbCug_nZ3OMmtWzJzTDXk44XGOf0NZ5Q&s=10"
+                 alt="Background 3">
+
+        </div>
+
+        <!-- DARK OVERLAY -->
+        <div class="background-overlay"></div>
+
+        <!-- LEFT ARROW -->
+        <button class="slider-btn prev"
+                id="prevBtn"
+                type="button"
+                aria-label="Previous image">
+            &#10094;
+        </button>
+
+        <!-- RIGHT ARROW -->
+        <button class="slider-btn next"
+                id="nextBtn"
+                type="button"
+                aria-label="Next image">
+            &#10095;
+        </button>
+
+        <!-- NAVIGATION DOTS -->
+        <div class="slider-dots">
+
+            <button class="dot active" data-slide="0"
+                    aria-label="Show image 1"></button>
+
+            <button class="dot" data-slide="1"
+                    aria-label="Show image 2"></button>
+
+            <button class="dot" data-slide="2"
+                    aria-label="Show image 3"></button>
+
+        </div>
+
+    </div>
+
+
+    <!-- NAVIGATION BAR -->
+    <header>
+
+        <nav class="navbar">
+
+            <h2 class="logo">MyPortfolio.</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- HOME SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h3>Hello, I'm</h3>
+
+            <h1>John Dale Salazar</h1>
+
+            <h2>Student | Game Developer</h2>
+
+            <p>
+                Welcome to my personal portfolio.
+                I am passionate about technology,
+                programming, and creating websites.
+            </p>
+
+            <a href="#projects" class="btn">
+                View My Work
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="b9d4a199-58f4-474a-bf73-9d30d1ed2713.png"
+                 alt="Profile Picture">
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+
+        <h1>About Me</h1>
+
+        <p>
+            Hi! I'm John Dale Salazar, a student who enjoys
+            learning programming and web development.
+            I love exploring new technologies and
+            developing creative projects.
+        </p>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section">
+
+        <h1>My Skills</h1>
+
+        <div class="cards">
+
+            <div class="card">Web Developer</div>
+
+            <div class="card">Game Developer</div>
+
+            <div class="card">UX/UI Designer</div>
+
+            <div class="card">Cyber Security Analyst</div>
+
+            <div class="card">Mobile App Developer</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section">
+
+        <h1>My Projects</h1>
+
+        <div class="cards">
+
+            <div class="project">
+
+                <h3>Image Carousel</h3>
+
+                <p>An interactive image slideshow.</p>
+
+            </div>
+
+            <div class="project">
+
+                <h3>Personal Website</h3>
+
+                <p>A simple and responsive website.</p>
+
+            </div>
+
+            <div class="project">
+
+                <h3>TrashVision</h3>
+
+                <p>An interactive visual computing project.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section">
+
+        <h1>Contact Me</h1>
+
+        <p>Email: yhuno1433@gmail.com</p>
+
+        <p>
+            Facebook:
+            <a href="https://www.facebook.com/SenpaiYhuno"
+               target="_blank"
+               rel="noopener noreferrer">
+                Visit My Facebook
+            </a>
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 My Personal Portfolio. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="cliff.js"></script>
+
+</body>
+</html>
