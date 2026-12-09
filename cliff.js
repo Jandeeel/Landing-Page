@@ -1,12 +1,12 @@
 
-// BACKGROUND IMAGE CAROUSEL
+
 
 document.addEventListener("DOMContentLoaded", function () {
 
-    // CURRENT SLIDE
+
     let currentSlide = 0;
 
-    // GET ELEMENTS
+
     const track = document.querySelector(".background-track");
 
     const nextBtn = document.getElementById("nextBtn");
@@ -18,21 +18,18 @@ document.addEventListener("DOMContentLoaded", function () {
     const totalSlides = 3;
 
 
-    // CHECK ELEMENTS
     if (!track || !nextBtn || !prevBtn || dots.length !== totalSlides) {
         console.error("Carousel elements are missing!");
         return;
     }
 
 
-    // UPDATE IMAGE
     function updateSlide() {
 
-        // MOVE BACKGROUND IMAGE
         track.style.transform =
             `translateX(-${currentSlide * (100 / totalSlides)}%)`;
 
-        // UPDATE ACTIVE DOT
+   
         dots.forEach(function (dot, index) {
 
             dot.classList.toggle(
@@ -45,7 +42,6 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
-    // RIGHT ARROW - NEXT IMAGE
     nextBtn.addEventListener("click", function () {
 
         currentSlide++;
@@ -61,7 +57,6 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 
-    // LEFT ARROW - PREVIOUS IMAGE
     prevBtn.addEventListener("click", function () {
 
         currentSlide--;
@@ -77,7 +72,6 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 
-    // CLICK NAVIGATION DOTS
     dots.forEach(function (dot, index) {
 
         dot.addEventListener("click", function () {
@@ -91,7 +85,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 
-    // INITIAL IMAGE
+
     updateSlide();
 
 });
